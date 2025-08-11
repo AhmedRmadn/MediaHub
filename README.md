@@ -24,7 +24,7 @@ It demonstrates:
 
 ### 📊 System Architecture Diagram
 
-![MediaHub Architecture](./MediaHub.PNG)
+![MediaHub Architecture](./mediahub.PNG)
 
 ---
 
